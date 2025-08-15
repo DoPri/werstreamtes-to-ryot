@@ -1,0 +1,18 @@
+[project]
+name = "werstreamtes-to-ryot"
+version = "0.1.0"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE"]
+readme = "README.md"
+authors = [
+    { name = "Dominic Prinz", email = "dominic@prinz.gg" }
+]
+requires-python = "~=3.12.6"
+dependencies = [
+    "beautifulsoup4>=4.13.4",
+    "gql[requests]>=3.5.3",
+    "requests>=2.32.4",
+]
+
+[tool.pyright]
+typeCheckingMode = "standard"
